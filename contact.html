@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+<style>
+     .mcr{
+           text-decoration: none;
+            color: black;
+            padding-left: 30px;
+            text-decoration: none;
+            color: black; 
+            padding-top: -200px;
+            
+            
+        }
+        div{
+            /* background-color: white; */
+            padding: 200px,200px;
+            padding-left: 100px;
+            padding-top: 30px;
+            padding-bottom: 10px;
+        }
+        #mcr{
+            padding: 15px;
+            background-color: black;
+        }
+        #button{
+             padding:10px;
+             text-decoration: none;
+             color: black;
+             height: 60px;
+             width: 700px;
+             margin-left: 400px;
+        }
+        .ser,.pro,.about,.car,.con,.call{
+            text-decoration: none;
+            background-color: black;
+        }
+        button{
+            padding: 5px;
+            border: none;
+            background-color: black;
+            color: white;
+           
+        }
+        #cl{
+            background-color: orange;
+            height: 50px;
+            width: 100px;
+        }
+        button:hover{
+            background-color: white;
+            color:black;
+        }
+        .button{
+            height:100px;
+            width: 100px;
+        }
+        .ser{
+            margin-left: 500px;
+        }
+        .ser,.pro,.about,.car,.con{
+            height: 50px;
+            width: 100px;
+        }
+        #cl:hover{
+            background-color: black;
+            color: white;
+        }
+        #cl{
+            color: black;
+        }
+        #mcr:hover{
+            background-color: black;
+            color: white;
+        }
+        .container {
+            display: flex;
+            max-width: 900px;
+            margin: auto;
+        }
+        .form{
+            flex: 1;
+            padding: 20px;
+        }
+        .form h2 { 
+            color: #ca1d0e;
+            font-size: 30px; 
+        }
+        input, textarea {
+            width: 100%;
+            border: none;
+            border-bottom: 1px solid white;
+            margin: 10px 0;
+            padding: 8px;
+        }
+        button {
+            background: orange;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+        }
+        textarea{
+            /* position:absolute; */
+            bottom:80px;
+            /* min-height:120px; */
+        }
+        .image{
+            /* width: 100%;
+            height: 100%; */
+            object-fit: cover;
+        }
+</style>
+</head>
+<body>
+  <div>
+        <a href="./index.html" class="mcr"><button id="mcr"><b>MCR</b><br>Construction</button></a>
+        <a href="./services.html"><button class="ser">Services</button></a>
+        <a href="./projects.html"><button class="pro">Projects</button></a>
+        <a href="./about us.html"><button class="about">About Us</button></a>
+        <a href="./career.html"><button class="car">Carrers</button></a>
+        <a href="./contact.html"><button class="con">Contact</button></a>
+        <a href="./callnow.html"><button  id="cl">Call Now!</button></a>
+    </div>
+  <div class="container">
+  <div class="form">
+      <p>Contact Us</p>
+      <h2>For Inquiries or Questions</h2>
+      <p>Please use the form or call us on 123-456-7890</p>
+      <form>
+        <div class="form1">
+          <input type="text" placeholder="First Name *" required>
+          <input type="text" placeholder="Last Name *" required>
+        </div>
+        <div class="form1">
+          <input type="email" placeholder="Email*" required="Enter an email address like example@mysite.com.">
+          <input type="text" placeholder="Subject">
+        </div>
+          <textarea placeholder="Leave us a message..."></textarea>
+          <button type="submit">Submit</button>
+        </div>
+      </form>
+    <div class="image">
+      <img height="700px" width="700px" src="https://static.wixstatic.com/media/c837a6_d1c2d1c821d7486c9476087d37894788~mv2.jpg/v1/fill/w_804,h_733,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/c837a6_d1c2d1c821d7486c9476087d37894788~mv2.jpg" >
+    </div>
+  </div>
+</body>
+</html>
